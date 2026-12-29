@@ -32,7 +32,7 @@ find /sys/kernel/iommu_groups -mindepth 1 -maxdepth 1 -type d | wc -l
 ## After a firmware reset
 
 - Keep both onboard LAN ports enabled for the [active-backup bond](https://github.com/labonsky/network-fixes-cloud-lab). Verify both links before relying on remote access.
-- On 29 December 2026, `sudo dmidecode -t memory` reported **6,000 MT/s** configured on all four 64 GB modules. Check the configured speed when comparing [DeepSeek results](https://labonsky.com/local-ai/deepseek). KVM does not require that speed.
+- On 29 December 2026, `sudo dmidecode -t memory` reported **6,000 MT/s** configured on all four 64 GB modules. Check the configured speed when comparing [DeepSeek results](https://labonsky.com/local-ai/benchmarks/deepseek). KVM does not require that speed.
 
 ## Leave other settings unchanged
 
