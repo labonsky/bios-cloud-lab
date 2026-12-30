@@ -25,7 +25,7 @@ find /sys/kernel/iommu_groups -mindepth 1 -maxdepth 1 -type d | wc -l
 ## Check the BIOS if needed
 
 - Open the lab console. Press **Delete** during startup and enter **Advanced Mode**.
-- Find **Tweaker → Advanced CPU Settings → SVM Mode**. Menu names can vary by BIOS version.
+- Find **Tweaker → Advanced CPU Settings → SVM Enable**. Some firmware versions call it **SVM Mode**.
 - Record the current value. If disabled, select **Enabled**, save and reboot. Repeat the checks above.
 - To undo the change, restore the recorded value and reboot.
 
@@ -49,4 +49,4 @@ sudo journalctl -k -b --no-pager | grep -iE 'kvm|svm|amd-vi|iommu'
 
 Look for an explicit firmware warning such as `SVM disabled by BIOS`. Keep raw logs out of Git.
 
-[Gigabyte AMD 800 BIOS guide](https://download.gigabyte.com/FileList/Manual/mb_manual_amd800-bios_e.pdf) · [Linux nested KVM guide](https://docs.kernel.org/virt/kvm/x86/running-nested-guests.html)
+[Gigabyte AMD 800 BIOS guide](https://download.gigabyte.com/FileList/Manual/mb_manual_amd800-bios_e_20260512.pdf?v=8602cabd7843ff02e0a533776d1292ed#page=10) · [Linux nested KVM guide](https://docs.kernel.org/virt/kvm/x86/running-nested-guests.html)
